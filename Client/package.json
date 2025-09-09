@@ -11,11 +11,15 @@
   "devDependencies": {
     "@hey-api/client-fetch": "^0.10.0",
     "@hey-api/openapi-ts": "^0.66.7",
+    "@types/slug": "^5.0.9",
     "@umbraco-cms/backoffice": "^*",
     "chalk": "^5.4.1",
     "cross-env": "^7.0.3",
     "node-fetch": "^3.3.2",
     "typescript": "^5.8.3",
     "vite": "^6.3.4"
+  },
+  "dependencies": {
+    "slug": "^11.0.0"
   }
 }
