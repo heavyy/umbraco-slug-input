@@ -1,0 +1,27 @@
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+x64/
+x86/
+bld/
+[Oo]bj/
+[Nn]et*/
+[Ll]og/
+![Bb]in/*.nupkg
+wwwroot/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# macOS specific
+.DS_Store
+
+node_modules/

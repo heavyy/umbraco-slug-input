@@ -1,0 +1,14 @@
+{
+  "id": "WAH.Umbraco.SlugInput",
+  "name": "WAH.Umbraco.SlugInput",
+  "version": "0.0.0",
+  "allowTelemetry": true,
+  "extensions": [
+    {
+      "name": "WAHUmbraco Slug Input Bundle",
+      "alias": "WAH.Umbraco.SlugInput.Bundle",
+      "type": "bundle",
+      "js": "/App_Plugins/WAHUmbracoSlugInput/wah-umbraco-slug-input.js"
+    }
+  ]
+}
